@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA 777</title>
+<meta name="claude:search" content="IA 777 é um registro de horas com ranking. A pessoa informa nome e chave Pix, anota as horas trabalhadas e compara o total no placar. Visual preto brilhante com letras brancas e efeitos 3D, com estilo tecnológico.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--card:#0a0000;--ink:#ff6b6b;--hi:#ff3b3b;--line:#8f1f1f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:#000}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) linear-gradient(#ff3b3b14 1px,transparent 1px) 0 0/100% 32px;color:var(--ink);font:1.125rem/1.6 Inter,system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:1.25rem;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));align-items:start}
+header,#msg,.wide{grid-column:1/-1}
+header{border-bottom:3px solid var(--hi)}
+h1,h2,button,b{font-family:Inter,system-ui,sans-serif}
+h1{font-size:clamp(3.5rem,18vw,7rem);line-height:1;margin:.5rem 0;color:var(--hi);text-shadow:0 0 24px #ff1f1f99}
+h2{font-size:1.5rem;margin:0 0 .5rem;color:var(--hi)}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem}
+nav a{color:var(--ink);border:2px solid var(--line);padding:.6rem 1rem;min-height:48px}
+section{background:var(--card);border:2px solid var(--line);border-top:6px solid var(--hi);padding:1.1rem;min-width:0}
+label{display:block;margin:.8rem 0 .25rem;font-weight:700}
+input,button{font:inherit;width:100%;min-height:52px;padding:.7rem;border-radius:2px;border:2px solid var(--hi);background:#000;color:var(--ink)}
+input::placeholder{color:#d95c5c}
+button{background:var(--hi);color:#000;font-weight:700;margin-top:1rem;cursor:pointer}
+button:disabled{opacity:.6}
+button.x{width:auto;min-height:44px;margin:0;padding:.2rem .7rem;background:#000;color:var(--ink)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+ol,ul{list-style:none;padding:0;margin:0}
+li{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;padding:.65rem .4rem;border-top:1px solid var(--line)}
+li span{flex:1;min-width:8rem;overflow-wrap:anywhere}
+li.top{background:var(--hi);color:#000;font-weight:700}
+small{display:block;font-size:1rem}
+#msg{margin:0;font-weight:700;min-height:1.6em}
+[hidden]{display:none!important}
+#cadastro{grid-column:1/-1;width:100%;max-width:30rem;justify-self:center}
+section{border-radius:6px;box-shadow:6px 6px 0 #4a0d0d,12px 12px 0 #240606,0 18px 40px #ff1f1f33}
+section{margin-right:12px}
+h1{text-shadow:1px 1px 0 #b51f1f,2px 2px 0 #9c1a1a,3px 3px 0 #831515,4px 4px 0 #6a1010,5px 5px 0 #510c0c,0 0 30px #ff1f1f88}
+button{box-shadow:0 6px 0 #8f1f1f}
+button:active{transform:translateY(4px);box-shadow:0 2px 0 #8f1f1f}
+.cena{perspective:600px;height:110px;display:grid;place-items:center;margin:1rem 0}
+.cubo{width:70px;height:70px;position:relative;transform-style:preserve-3d;transform:rotateX(-22deg) rotateY(35deg);animation:gira 14s linear infinite}
+.cubo i{position:absolute;inset:0;display:grid;place-items:center;border:2px solid #ff3b3b;background:#1a0000cc;font:700 1.6rem Inter,sans-serif;color:#ff6b6b}
+.cubo i:nth-child(1){transform:translateZ(35px)}
+.cubo i:nth-child(2){transform:rotateY(90deg) translateZ(35px)}
+.cubo i:nth-child(3){transform:rotateY(180deg) translateZ(35px)}
+.cubo i:nth-child(4){transform:rotateY(-90deg) translateZ(35px)}
+.cubo i:nth-child(5){transform:rotateX(90deg) translateZ(35px)}
+.cubo i:nth-child(6){transform:rotateX(-90deg) translateZ(35px)}
+@keyframes gira{to{transform:rotateX(-22deg) rotateY(395deg)}}
+@media(prefers-reduced-motion:reduce){.cubo{animation:none}}
+:root{--ink:#fff;--line:#555}
+html{background:#000}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#4a4a55,#0b0b0e 45%,#000) fixed}
+h2,.cubo i,input::placeholder,nav button{color:#fff}
+h1{color:#fff;text-shadow:1px 1px 0 #ccc,2px 2px 0 #aaa,3px 3px 0 #888,4px 4px 0 #666,5px 5px 0 #444,0 0 30px #fff6}
+section{background:linear-gradient(160deg,#2b2b31,#0c0c0f 40%,#000);border:1px solid #666;border-top:5px solid #ff3b3b;border-radius:12px;box-shadow:inset 0 1px 0 #fff5,5px 5px 0 #333,10px 10px 0 #191919,0 20px 40px #000}
+input{border-color:#888;box-shadow:inset 0 3px 8px #000}
+li{border:1px solid #555;border-radius:8px;margin:0 0 .7rem;background:linear-gradient(#303036,#0d0d10);box-shadow:inset 0 1px 0 #fff4,0 5px 0 #000,0 6px 0 #444}
+li.top{background:linear-gradient(#fff,#bbb);color:#000}
+button{background:linear-gradient(#fff,#bbb);border-color:#fff;color:#000}
+button,button:active{box-shadow:0 5px 0 #666}
+button.x{color:#fff;background:#000}
+nav button{flex:1;width:auto;min-width:6rem;background:linear-gradient(#333,#0c0c0f);border-color:#666}
+nav button[aria-pressed=true]{background:linear-gradient(#fff,#bbb);color:#000;transform:translateY(4px);box-shadow:0 1px 0 #666}
+#horas,#placar{grid-column:1/-1;width:calc(100% - 12px);max-width:36rem;justify-self:center}
+body{font-size:1.0625rem;background:radial-gradient(ellipse at 50% -20%,#2c2f36,#0b0c0f 50%,#000) fixed}
+main{max-width:40rem;grid-template-columns:1fr}
+header{border-bottom:1px solid #333;padding-bottom:.5rem}
+h1{font-size:2.25rem;letter-spacing:-.02em;text-shadow:0 2px 0 #444;margin:.5rem 0 0}
+header p{margin:0 0 1rem;color:#c4c7ce}
+h2{font-size:1.25rem}
+section,#horas,#placar{width:100%;max-width:none;margin:0}
+section{background:linear-gradient(180deg,#1c1e24,#0e0f12);border:1px solid #34363d;border-radius:16px;padding:1.5rem;box-shadow:inset 0 1px 0 #ffffff1f,0 24px 48px -12px #000}
+input{border:1px solid #6b6f7a;border-radius:10px;background:#08090b;box-shadow:inset 0 2px 4px #000}
+button{border-radius:10px;border-width:1px;font-weight:600}
+button,button:active{box-shadow:0 2px 0 #777,0 8px 16px -6px #000}
+button:active{transform:translateY(2px)}
+button.x{box-shadow:none}
+nav button{margin:0 0 .5rem}
+nav button[aria-pressed=true]{transform:none;box-shadow:0 2px 0 #777}
+li{border-color:#34363d;border-radius:10px;margin-bottom:.5rem;padding:.75rem .9rem;background:linear-gradient(#202229,#14151a);box-shadow:inset 0 1px 0 #ffffff14,0 4px 10px -4px #000}
+li.top{background:linear-gradient(#fff,#d5d7dc);color:#000}
+select,textarea{font:inherit;width:100%;min-height:52px;padding:.6rem;border-radius:10px;border:1px solid #6b6f7a;background:#08090b;color:#fff}
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:.5rem 0;text-align:center}
+#cal div{border:1px solid #34363d;border-radius:8px;min-height:48px;font-size:.8rem}
+#cal .on{background:#fff;color:#000;font-weight:700}
+li img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.mes{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.mes button{width:52px;margin:0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>IA 777</h1>
+<p>Horas de gravação por IA: quem gravou, quanto, para quem e em que dia.</p>
+</header>
+<p id="msg" role="status">Carregando…</p>
+
+<section id="cadastro">
+<div id="p3" hidden>
+<h2 id="ola"></h2>
+<p>Cadastro salvo. Role para baixo para anotar suas horas.</p>
+<img id="previa" alt="Sua foto" width="96" height="96" style="border-radius:50%" hidden>
+<p id="fmsg" role="status"></p>
+<label for="foto">Sua foto (opcional, visível a todos)</label><input id="foto" type="file" accept="image/*">
+<button id="semfoto">Remover foto</button>
+<button id="editar">Editar nome e Pix</button>
+</div>
+<div id="p1">
+<h2>Passo 1 de 2: seu nome</h2>
+<label for="nome">Nome</label><input id="nome" maxlength="40" autocomplete="name">
+<button id="ir">Continuar</button>
+</div>
+<div id="p2" hidden>
+<h2>Passo 2 de 2: sua chave Pix</h2>
+<label for="pix">Chave Pix</label><input id="pix" maxlength="100">
+<small id="priv"></small>
+<button id="salvar" disabled>Salvar cadastro</button>
+<button id="voltar">Voltar</button>
+</div>
+</section>
+
+<section id="horas">
+<h2>Anotar horas</h2>
+<label for="data">Dia</label><input id="data" type="date">
+<label for="quem">Para quem</label><select id="quem"><option>Luciano</option><option>Sérgio</option><option>Dudu</option></select>
+<label for="h">Horas</label><input id="h" type="number" min="0" max="24" inputmode="numeric" placeholder="0">
+<label for="m">Minutos</label><input id="m" type="number" min="0" max="59" inputmode="numeric" placeholder="0">
+<label for="obs">Observação</label><textarea id="obs" maxlength="200" rows="2"></textarea>
+<button id="add" disabled>Anotar horas</button>
+<ul id="hist"></ul>
+</section>
+
+<section id="painel">
+<h2>Painel de horas</h2>
+<label for="fp">Pessoa</label><select id="fp"><option value="">Todas as pessoas</option></select>
+<label for="fq">Para quem</label><select id="fq"><option value="">Todos</option></select>
+<label for="fd">Período</label><select id="fd"><option value="7">Últimos 7 dias</option><option value="m">Este mês</option><option value="a">Mês passado</option><option value="">Tudo</option></select>
+<div class="mes"><button id="ant" aria-label="Mês anterior">‹</button><b id="mes"></b><button id="prox" aria-label="Próximo mês">›</button></div>
+<div id="cal"></div>
+<p id="soma"></p>
+<ul id="todos"></ul>
+</section>
+<section id="placar" class="wide"><h2>Ranking</h2><ol id="rank"></ol></section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+let db,uid,me={nome:"",itens:[]},ranking=[],pixs={},busy=false;
+const fmt=min=>Math.floor(min/60)+"h "+String(min%60).padStart(2,"0")+"min";
+const total=p=>(p.itens||[]).reduce((s,i)=>s+(Number(i.min)||0),0);
+const say=t=>$("msg").textContent=t;
+const hoje=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$("data").value=hoje;$("data").max=hoje;$("data").disabled=true;
+
+function li(txt,sub){const l=document.createElement("li"),s=document.createElement("span"),m=document.createElement("small");s.textContent=txt;m.textContent=sub||"";s.append(m);l.append(s);return l}
+function comFoto(l,f){if(typeof f==="string"&&f.startsWith("data:image/jpeg;base64,")){const i=new Image();i.src=f;i.alt="";l.prepend(i)}return l}
+$("foto").onchange=async()=>{
+  const file=$("foto").files[0];if(!file)return;
+  try{
+    $("fmsg").textContent="Carregando foto…";
+    const url=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)});
+    const b=new Image();b.src=url;await b.decode();
+    const c=document.createElement("canvas"),n=Math.min(b.width,b.height);
+    c.width=c.height=96;c.getContext("2d").drawImage(b,(b.width-n)/2,(b.height-n)/2,n,n,0,0,96,96);
+    const ok=await save({...me,foto:c.toDataURL("image/jpeg",.7)},"Foto salva.");
+    $("fmsg").textContent=ok?"Foto salva.":"A foto não foi salva. Verifique sua conta e permissão e tente de novo.";
+  }catch(e){$("fmsg").textContent="Não foi possível ler essa imagem. Tente uma foto JPG ou PNG."}
+  $("foto").value="";
+};
+$("semfoto").onclick=()=>save({...me,foto:""},"Foto removida.");
+function draw(){
+  const list=(db?ranking:(me.nome?[{id:uid,...me}]:[])).slice().sort((a,b)=>total(b)-total(a));
+  $("rank").replaceChildren(...list.map((p,i)=>{
+    const l=li((i+1)+"º "+p.nome+(p.id===uid?" (você)":""),pixs[p.id]&&p.id!==uid?"Pix: "+pixs[p.id]:"");
+    const b=document.createElement("b");b.textContent=fmt(total(p));l.append(b);if(!i&&total(p))l.className="top";return comFoto(l,p.foto)}));
+  if(!list.length)$("rank").append(li("Ninguém no ranking ainda. Salve seu cadastro para entrar."));
+  $("hist").replaceChildren(...me.itens.map((it,n)=>{
+    const l=li(it.d.split("-").reverse().join("/")),b=document.createElement("b"),x=document.createElement("button");
+    b.textContent=fmt(it.min);x.textContent="Apagar";x.className="x";
+    x.onclick=()=>save({...me,itens:me.itens.filter((_,k)=>k!==n)},"Registro apagado.");
+    l.append(b);if(it.d===hoje)l.append(x);return l}).slice(0,30));
+  painel();
+  const f=typeof me.foto==="string"&&me.foto.startsWith("data:image/jpeg;base64,")?me.foto:"";
+  $("previa").hidden=!f;if(f)$("previa").src=f;
+}
+for(const o of $("quem").options)$("fq").add(new Option(o.text));
+let ref=new Date(hoje+"T12:00:00Z");ref.setUTCDate(1);
+function painel(){
+  const gente=db?ranking:(me.nome?[{id:uid||"eu",...me}]:[]);
+  const fp=$("fp").value,fq=$("fq").value,fd=$("fd").value;
+  $("fp").replaceChildren(new Option("Todas as pessoas",""),...gente.map(p=>new Option(p.nome,p.id||"eu")));$("fp").value=fp;
+  const regs=gente.filter(p=>!fp||(p.id||"eu")===fp).flatMap(p=>(p.itens||[]).filter(i=>typeof i.d==="string"&&(!fq||i.q===fq)).map(i=>({...i,nome:p.nome,foto:p.foto})));
+  const ym=ref.toISOString().slice(0,7),dias=new Date(Date.UTC(ref.getUTCFullYear(),ref.getUTCMonth()+1,0)).getUTCDate();
+  $("mes").textContent=ref.toLocaleDateString("pt-BR",{month:"long",year:"numeric",timeZone:"UTC"});
+  const cel=(t,c)=>{const e=document.createElement("div");e.textContent=t;if(c)e.className=c;return e};
+  const cal=["D","S","T","Q","Q","S","S"].map(x=>cel(x));
+  for(let i=0;i<ref.getUTCDay();i++)cal.push(cel(""));
+  for(let d=1;d<=dias;d++){const k=ym+"-"+String(d).padStart(2,"0"),min=regs.filter(r=>r.d===k).reduce((a,r)=>a+(Number(r.min)||0),0);cal.push(cel(min?d+" · "+Math.round(min/6)/10+"h":d,min?"on":""))}
+  $("cal").replaceChildren(...cal);
+  const base=new Date(hoje+"T12:00:00Z");let de="",ate=hoje;
+  if(fd==="7"){base.setUTCDate(base.getUTCDate()-6);de=base.toISOString().slice(0,10)}
+  if(fd==="m")de=hoje.slice(0,8)+"01";
+  if(fd==="a"){base.setUTCDate(0);ate=base.toISOString().slice(0,10);de=ate.slice(0,8)+"01"}
+  const f=regs.filter(r=>r.d>=de&&r.d<=ate).sort((a,b)=>b.d.localeCompare(a.d));
+  $("soma").textContent=f.length+" registros, "+fmt(f.reduce((a,r)=>a+(Number(r.min)||0),0));
+  $("todos").replaceChildren(...f.slice(0,100).map(r=>{const l=li(r.nome+" · "+fmt(Number(r.min)||0),[r.d.split("-").reverse().join("/"),r.q,r.obs].filter(Boolean).join(" · "));return comFoto(l,r.foto)}));
+}
+$("fp").onchange=$("fq").onchange=$("fd").onchange=painel;
+$("ant").onclick=()=>{ref.setUTCMonth(ref.getUTCMonth()-1);painel()};
+$("prox").onclick=()=>{ref.setUTCMonth(ref.getUTCMonth()+1);painel()};
+async function save(novo,ok,pix){
+  if(busy)return;busy=true;
+  try{
+    if(db){
+      if(pix!==undefined)await db.doc("pix/"+uid).set({pix});
+      await db.doc("rank/"+uid).set(novo);
+    }else{
+      localStorage.setItem("ia777",JSON.stringify({...novo,pix:pix??$("pix").value}));
+    }
+    me=novo;say(ok);draw();busy=false;return true;
+  }catch(e){say("Não foi possível salvar. Confira se você entrou na sua conta e tem permissão para interagir.")}
+  busy=false;
+}
+$("salvar").onclick=()=>{
+  const nome=$("nome").value.trim(),pix=$("pix").value.trim();
+  if(!nome||!pix)return say("Preencha o nome e a chave Pix.");
+  save({...me,nome},"Cadastro salvo.",pix).then(ok=>{if(ok)passo(3,true)});
+};
+function passo(n,rolar){
+  [1,2,3].forEach(i=>$("p"+i).hidden=i!==n);
+  if(n===3){
+    $("ola").textContent="Olá, "+me.nome;
+    if(rolar)$("horas").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  }else if(rolar)$(n===1?"nome":"pix").focus();
+}
+$("editar").onclick=()=>passo(1,true);
+$("ir").onclick=()=>{if(!$("nome").value.trim())return say("Escreva seu nome para continuar.");say("");passo(2,true)};
+$("voltar").onclick=()=>passo(1,true);
+$("nome").onkeydown=e=>{if(e.key==="Enter")$("ir").click()};
+$("pix").onkeydown=e=>{if(e.key==="Enter"&&!$("salvar").disabled)$("salvar").click()};
+$("add").onclick=()=>{
+  if(!me.nome)return say("Antes, salve seu nome e Pix.");
+  const h=Number($("h").value),m=Number($("m").value),min=h*60+m,d=$("data").value;
+  const dia=me.itens.filter(i=>i.d===d).reduce((s,i)=>s+i.min,0);
+  if(!d||d>hoje||!Number.isInteger(min)||h<0||m<0||m>59||min<=0)return say("Informe um dia e um tempo válidos.");
+  if(dia+min>1440)return say("Um dia não pode passar de 24 horas.");
+  if(me.itens.length>=1000)return say("Limite de registros atingido.");
+  save({...me,itens:[{d,min,q:$("quem").value,obs:$("obs").value.trim()},...me.itens]},"Horas anotadas.");
+  $("h").value=$("m").value=$("obs").value="";
+};
+(async()=>{
+  try{
+    const c=window.claude;
+    const base=c?await c.use("db"):null,user=c?await c.use("user"):null;
+    uid=user?await user.id():null;
+    if(base&&uid){
+      const r=await base.doc("rank/"+uid).get(),p=await base.doc("pix/"+uid).get();
+      db=base;
+      if(r.exists)me={itens:[],...r.data()};
+      if(p.exists)$("pix").value=p.data().pix;
+      db.collection("rank").onSnapshot(s=>{ranking=s.docs.map(d=>({id:d.id,...d.data()}));draw()},()=>say("Não foi possível carregar o ranking."));
+      db.collection("pix").onSnapshot(s=>{pixs={};s.docs.forEach(d=>pixs[d.id]=d.data().pix);draw()},()=>{});
+      $("priv").textContent="Seu Pix aparece só para você e para o dono do site. Nome e horas ficam visíveis a todos no ranking.";
+      say("");
+    }else{
+      try{const s=JSON.parse(localStorage.getItem("ia777"));if(s){me={nome:s.nome,itens:s.itens||[]};$("pix").value=s.pix||""}}catch(e){}
+      say("Modo local: os dados ficam só neste aparelho. O ranking entre várias pessoas não funciona neste modo.");
+      $("priv").textContent="Neste modo, o Pix fica salvo só neste aparelho.";
+    }
+    $("nome").value=me.nome;$("salvar").disabled=$("add").disabled=false;draw();passo(me.nome&&$("pix").value?3:$("nome").value?2:1);
+  }catch(e){say("Não foi possível carregar seus dados. Recarregue a página.")}
+})();
+</script>
+</body>
+</html>
